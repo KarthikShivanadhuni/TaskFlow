@@ -171,6 +171,19 @@ The application was manually tested for:
 - Calendar-based task management.
 - Production deployment.
 
+
+## Application Screenshots
+
+### Login Page
+![TaskFlow Login](screenshot/login.png)
+
+### Registration Page
+![TaskFlow Registration](screenshot/register.png)
+
+### Dashboard
+![TaskFlow Dashboard](screenshot/dashboard.png)
+
+
 ## Author
 
 **Karthik Shivanadhuni**
