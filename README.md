@@ -183,7 +183,6 @@ The application was manually tested for:
 ### Dashboard
 ![TaskFlow Dashboard](screenshot/dashboard.png)
 
-
 ## Author
 
 **Karthik Shivanadhuni**
