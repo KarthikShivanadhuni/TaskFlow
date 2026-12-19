@@ -7,6 +7,25 @@ TaskFlow is a full-stack task management application built using the MERN stack.
 
 [View TaskFlow Live](https://taskflow-client-neon.vercel.app/)
 
+
+## AI-Assisted Development – Code0
+
+Code0 was used as an AI-assisted development tool during the development of TaskFlow.
+
+It helped with codebase understanding, configuration improvements, and backend security enhancements.
+
+The following development activities were completed using Code0:
+
+1. **Application Architecture Review:** Reviewed the MERN application architecture, authentication flow, validation, and potential security improvements.
+
+2. **Frontend API Configuration:** Updated the Axios configuration to use environment variables for the backend API URL while preserving JWT authentication.
+
+3. **Backend Security Improvements:** Implemented security headers using Helmet, restricted CORS, configured request body limits, added authentication rate limiting, and introduced JWT secret startup validation.
+
+All proposed changes were reviewed and independently tested before being committed.
+
+For detailed prompts, Code0 contributions, verification steps, and outcomes, see 👉[CODE0_USAGE.md](CODE0_USAGE.md).👈
+
 ## Features
 
 ### Authentication
@@ -188,23 +207,6 @@ The application was manually tested for:
 ![TaskFlow Dashboard](screenshot/dashboard.png)
 
 
-## AI-Assisted Development – Code0
-
-Code0 was used as an AI-assisted development tool during the development of TaskFlow.
-
-It helped with codebase understanding, configuration improvements, and backend security enhancements.
-
-The following development activities were completed using Code0:
-
-1. **Application Architecture Review:** Reviewed the MERN application architecture, authentication flow, validation, and potential security improvements.
-
-2. **Frontend API Configuration:** Updated the Axios configuration to use environment variables for the backend API URL while preserving JWT authentication.
-
-3. **Backend Security Improvements:** Implemented security headers using Helmet, restricted CORS, configured request body limits, added authentication rate limiting, and introduced JWT secret startup validation.
-
-All proposed changes were reviewed and independently tested before being committed.
-
-For detailed prompts, Code0 contributions, verification steps, and outcomes, see [CODE0_USAGE.md](CODE0_USAGE.md).
 
 
 ## Application Architecture
