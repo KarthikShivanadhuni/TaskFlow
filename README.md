@@ -183,6 +183,53 @@ The application was manually tested for:
 ### Dashboard
 ![TaskFlow Dashboard](screenshot/dashboard.png)
 
+
+## AI-Assisted Development – Code0
+
+Code0 was used as an AI-assisted development tool during the development of TaskFlow.
+
+It helped with codebase understanding, configuration improvements, and backend security enhancements.
+
+The following development activities were completed using Code0:
+
+1. **Application Architecture Review:** Reviewed the MERN application architecture, authentication flow, validation, and potential security improvements.
+
+2. **Frontend API Configuration:** Updated the Axios configuration to use environment variables for the backend API URL while preserving JWT authentication.
+
+3. **Backend Security Improvements:** Implemented security headers using Helmet, restricted CORS, configured request body limits, added authentication rate limiting, and introduced JWT secret startup validation.
+
+All proposed changes were reviewed and independently tested before being committed.
+
+For detailed prompts, Code0 contributions, verification steps, and outcomes, see [CODE0_USAGE.md](CODE0_USAGE.md).
+
+
+## Application Architecture
+
+TaskFlow follows a client-server architecture:
+
+```text
+React.js + Vite (Frontend)
+        |
+        | Axios / REST API requests
+        v
+Node.js + Express.js (Backend)
+        |
+        | Authentication, Middleware,
+        | Validation and Controllers
+        v
+Mongoose (ODM)
+        |
+        v
+MongoDB Atlas (Database)
+
+
+## Known Limitations
+
+- The application is currently configured for local development and has not been deployed to a public hosting platform.
+- Automated backend test coverage has not yet been added. Major workflows and API endpoints were tested manually using the frontend, Postman, and curl.
+- JWT tokens are stored in browser localStorage. A production version could use secure, HTTP-only cookies with appropriate CSRF protection.
+- Authentication rate limiting currently uses an in-memory store. A shared store would be needed if the backend were deployed across multiple instances.
+
 ## Author
 
 **Karthik Shivanadhuni**
